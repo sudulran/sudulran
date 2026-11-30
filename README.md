@@ -93,8 +93,6 @@ Always interested in learning new technologies and building practical solutions.
 
 ## 📌 Featured Projects
 
-## 📌 Featured Projects
-
 ### 🤖 [PropWise AI – Agentic AI Property Decision Support System](https://github.com/Akilajayathunga/propwise-ai)
 
 Collaborative university project developing an AI-powered property decision support platform for property discovery, evaluation, conceptual home planning and preliminary cost estimation.
