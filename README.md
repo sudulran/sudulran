@@ -93,75 +93,83 @@ Always interested in learning new technologies and building practical solutions.
 
 ## 📌 Featured Projects
 
-🤖 PropWise AI – Agentic AI Property Decision Support System
+## 📌 Featured Projects
+
+### 🤖 [PropWise AI – Agentic AI Property Decision Support System](https://github.com/Akilajayathunga/propwise-ai)
 
 Collaborative university project developing an AI-powered property decision support platform for property discovery, evaluation, conceptual home planning and preliminary cost estimation.
 
-My Contribution: Agent 4 implementation and integration, covering final recommendation ranking, eligibility checks, grounded Gemini explanations, AI guardrails, fallback handling and regression testing.
+**My Contribution:** Agent 4 implementation and integration, covering final recommendation ranking, eligibility checks, grounded Gemini explanations, AI guardrails, fallback handling and regression testing.
 
-Technologies: Python, FastAPI, Pydantic, Pandas, Gemini API, JavaScript, HTML, CSS.
+**Technologies:** Python, FastAPI, Pydantic, Pandas, Gemini API, JavaScript, HTML, CSS.
 
-📊 Olist E-Commerce Data Warehouse & BI Analytics
+---
+
+### 📊 Olist E-Commerce Data Warehouse & BI Analytics
 
 Designed and developed a data warehouse and business intelligence solution to analyse e-commerce operations and generate meaningful business insights.
 
-Key Areas: ETL workflows, dimensional modelling, analytical cubes and interactive reporting.
+**Key Areas:** ETL workflows, dimensional modelling, analytical cubes and interactive reporting.
 
-Technologies: SQL Server, SSIS, SSAS, Power BI.
+**Technologies:** SQL Server, SSIS, SSAS, Power BI.
 
-🤖 Hotel Booking Cancellation Prediction System
+---
+
+### 🤖 [Hotel Booking Cancellation Prediction System](https://github.com/sudulran/IT3051-Group27-Hotel-Cancellation-Prediction)
 
 Led a team in developing an end-to-end machine learning system to predict hotel booking cancellations using information available at booking time.
 
-Key Areas: Exploratory data analysis, data preprocessing, feature engineering, leakage-safe chronological validation, XGBoost classification, hyperparameter tuning, decision-threshold selection and model evaluation.
+**Key Areas:** Exploratory data analysis, data preprocessing, feature engineering, leakage-safe chronological validation, XGBoost classification, hyperparameter tuning, decision-threshold selection and model evaluation.
 
-System: FastAPI backend and React frontend for entering booking details and viewing cancellation predictions with estimated probabilities.
+**System:** FastAPI backend and React frontend for entering booking details and viewing cancellation predictions with estimated probabilities.
 
-Technologies: Python, Pandas, NumPy, Scikit-learn, XGBoost, FastAPI, React.js, Vite, Tailwind CSS.
+**Technologies:** Python, Pandas, NumPy, Scikit-learn, XGBoost, FastAPI, React.js, Vite, Tailwind CSS.
 
-📈 Customer Churn Prediction System
+---
+
+### 📈 [Customer Churn Prediction System](https://github.com/sudulran/customer-churn-prediction)
 
 Machine learning project focused on identifying customers who are likely to discontinue a service using customer data.
 
-Key Areas: Exploratory data analysis, data preprocessing, classification models and model evaluation.
+**Key Areas:** Exploratory data analysis, data preprocessing, classification models and model evaluation.
 
-Technologies: Python, Pandas, Scikit-learn, Logistic Regression, Random Forest.
+**Technologies:** Python, Pandas, Scikit-learn, Logistic Regression, Random Forest.
 
-💻 Uninex – Smart Resource Management & Booking System
+---
+
+### 💻 [Uninex – Smart Resource Management & Booking System](https://github.com/Hansana477/it3030-paf-2026-smart-campus-group122)
 
 Collaborative university project developing a full-stack web application to streamline university resource management, facility bookings and maintenance operations.
 
-Key Features: Resource management, booking workflows, QR-based approvals, role-based access control, notifications, maintenance and incident ticketing.
+**Key Features:** Resource management, booking workflows, QR-based approvals, role-based access control, notifications, maintenance and incident ticketing.
 
-My Contribution: Developed the Maintenance & Incident Ticketing module across the backend and frontend, implementing ticket creation and tracking, technician assignment and claiming, status management, comments, image attachments, validation, activity logging and ticket reporting.
+**My Contribution:** Developed the Maintenance & Incident Ticketing module across the backend and frontend, implementing ticket creation and tracking, technician assignment and claiming, status management, comments, image attachments, validation, activity logging and ticket reporting.
 
-Technologies: Java, Spring Boot, React.js, MongoDB, REST APIs, Git, GitHub.
+**Technologies:** Java, Spring Boot, React.js, MongoDB, REST APIs, Git, GitHub.
 
-🏋️ Supreme Fitness – Online Gym Management System
+---
+
+### 🏋️ [Supreme Fitness – Online Gym Management System](https://github.com/sudulran/SupremeFitness)
 
 Team-based full-stack web application designed to streamline gym operations and improve member management.
 
-My Role: Project Leader & Full-Stack Developer.
+**My Role:** Project Leader & Full-Stack Developer.
 
-My Contribution: Primarily worked on workout and meal planning features, alongside project coordination and full-stack development.
+**My Contribution:** Primarily worked on workout and meal planning features, alongside project coordination and full-stack development.
 
-Key Features: Membership management, workout and meal planning, trainer appointments, inventory management, progress tracking and role-based dashboards.
+**Key Features:** Membership management, workout and meal planning, trainer appointments, inventory management, progress tracking and role-based dashboards.
 
-Technologies: MongoDB, Express.js, React.js, Node.js, Tailwind CSS, JWT.
+**Technologies:** MongoDB, Express.js, React.js, Node.js, Tailwind CSS, JWT.
 
 ---
 
 ## 📈 Currently Learning
 
-Deep Learning and Advanced Machine Learning
-
-Data Engineering and ETL Pipelines
-
-MLOps and Model Deployment
-
-Cloud Computing and AWS
-
-Agentic AI and LLM-powered Applications
+- Deep Learning and Advanced Machine Learning
+- Data Engineering and ETL Pipelines
+- MLOps and Model Deployment
+- Cloud Computing and AWS
+- Agentic AI and LLM-powered Applications
 
 ---
 
